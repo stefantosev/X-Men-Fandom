@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Wolverine",
+    "alias": "Logan",
+    "powers": ["Regeneration", "Adamantium Claws", "Enhanced Senses"],
+    "location": "Canada",
+    "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/09/Marvels-Wolverine-1.jpg"
+  },
+  {
+    "name": "Cyclops",
+    "alias": "Scott Summers",
+    "powers": ["Optic Blast", "Leadership"],
+    "location": "Xavier's School for Gifted Youngsters",
+    "image": "https://i.pinimg.com/736x/94/b8/13/94b8135d4c2576fc54417415108c25cd.jpg"
+  },
+  {
+    "name": "Storm",
+    "alias": "Ororo Munroe",
+    "powers": ["Weather Manipulation", "Flight"],
+    "location": "Kenya",
+    "image": "https://www.writeups.org/wp-content/uploads/Storm-Marvel-Comics-X-Men-Ororo-Munroe.jpg"
+  },
+  {
+    "name": "Jean Grey",
+    "alias": "Phoenix",
+    "powers": ["Telepathy", "Telekinesis", "Phoenix Force"],
+    "location": "USA",
+    "image": "https://i.redd.it/w3os0emapwk91.jpg"
+  },
+  {
+    "name": "Beast",
+    "alias": "Hank McCoy",
+    "powers": ["Super Strength", "Agility", "Genius-level Intellect"],
+    "location": "USA",
+    "image": "https://www.writeups.org/wp-content/uploads/Beast-Marvel-Comics-McCoy-Avengers-Defenders-X-Men.jpg"
+  },
+  {
+    "name": "Professor X",
+    "alias": "Charles Xavier",
+    "powers": ["Telepathy", "Mind Control", "Illusions"],
+    "location": "Xavier's School for Gifted Youngsters",
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/9e/Professor_X%2C_New_Avengers%2C_Illuminati.jpg"
+  },
+  {
+    "name": "Magneto",
+    "alias": "Erik Lehnsherr",
+    "powers": ["Magnetism Manipulation", "Flight", "Metal Control"],
+    "location": "Genosha",
+    "image": "https://upload.wikimedia.org/wikipedia/en/4/49/Ultimate_X-Men_62.jpg"
+  },
+  {
+    "name": "Colossus",
+    "alias": "Piotr Rasputin",
+    "powers": ["Organic Steel Transformation", "Super Strength"],
+    "location": "Russia",
+    "image": "https://www.xmen-supreme.com/images/Colossus.jpg"
+  },
+  {
+    "name": "Nightcrawler",
+    "alias": "Kurt Wagner",
+    "powers": ["Teleportation", "Enhanced Agility", "Camouflage"],
+    "location": "Germany",
+    "image": "https://preview.redd.it/yes-or-no-for-the-avengers-nightcrawler-v0-qw3b0evkddqd1.jpeg?width=640&crop=smart&auto=webp&s=d72f004ba3cb49d5ab2f99f1d74f5fff961a2d09"
+  },
+  {
+    "name": "Rogue",
+    "alias": "Anna Marie",
+    "powers": ["Power Absorption", "Flight", "Super Strength"],
+    "location": "Mississippi, USA",
+    "image": "https://alexgear.com/cdn/shop/files/X-Men-97-Rogue-Green-Jacket.jpg?v=1718929919"
+  },
+  {
+    "name": "Gambit",
+    "alias": "Remy LeBeau",
+    "powers": ["Kinetic Energy Manipulation", "Expert Combatant"],
+    "location": "New Orleans, USA",
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/94/Gambit_%28Marvel_Comics%29.png"
+  },
+  {
+    "name": "Iceman",
+    "alias": "Bobby Drake",
+    "powers": ["Cryokinesis", "Ice Transformation", "Thermal Resistance"],
+    "location": "USA",
+    "image": "https://upload.wikimedia.org/wikipedia/en/0/03/Iceman.png"
+  },
+  {
+    "name": "Psylocke",
+    "alias": "Elizabeth Braddock",
+    "powers": ["Telepathy", "Telekinesis", "Psychic Weapons"],
+    "location": "England",
+    "image": "https://cdn.marvel.com/content/1x/clean-14.jpg"
+  },
+  {
+    "name": "Emma Frost",
+    "alias": "White Queen",
+    "powers": ["Telepathy", "Diamond Form"],
+    "location": "Massachusetts, USA",
+    "image": "https://i.pinimg.com/736x/49/07/22/490722ac3b6d4e87be1f170b35afec52.jpg"
+  },
+  {
+    "name": "Jubilee",
+    "alias": "Jubilation Lee",
+    "powers": ["Plasmoid Energy Blasts", "Enhanced Agility"],
+    "location": "California, USA",
+    "image": "https://giknutye.ru/wp-content/uploads/2016/09/Jubilee-2.jpg"
+  },
+  {
+    "name": "Bishop",
+    "alias": "Lucas Bishop",
+    "powers": ["Energy Absorption & Redirection", "Marksman"],
+    "location": "Future Timeline",
+    "image": "https://external-preview.redd.it/HQ_psc4r93tYiCKRZPz5iHhOB9gmLtSjZrMKMblRQaA.jpg?width=640&crop=smart&auto=webp&s=eb540a543be7d7822bdc9a46cd85c1949f10479d"
+  }
+]

@@ -1,0 +1,97 @@
+.character-card {
+  background: rgba(255, 255, 255, 0.05); /* transparent table row */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column; /* stack image + text vertically */
+  align-items: center; /* center everything */
+  text-align: center;   /* center text */
+  padding: 2rem;
+  margin: 1rem auto;
+  width: 90%;           /* spread across the page but leave margins */
+  max-width: 1200px;    /* prevent it from being too huge on big screens */
+  transition: transform 0.2s ease;
+}
+
+.character-card:hover {
+  transform: scale(1.01);
+}
+
+/* Character Image */
+.character-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Character Info */
+.character-info {
+  width: 100%;
+}
+
+.character-info h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+
+.character-info p {
+  color: #ddd;
+  font-size: 1rem;
+  margin: 0.3rem 0;
+}
+
+.character-info span {
+  font-weight: bold;
+  color: #facc15; /* golden highlight */
+}
+
+/* Page Container */
+.characters-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.characters-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  gap: 1.5rem;
+}
+
+.characters-btn {
+  background: linear-gradient(135deg, #1e293b, #334155);
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  border-radius: 9999px; /* pill shape */
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.characters-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transform: scale(1.08);
+  border-color: #60a5fa;
+  box-shadow: 0 0 12px rgba(37, 99, 235, 0.7);
+}
+
+.characters-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.characters-page-info {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #facc15; /* golden highlight */
+}
+

@@ -1,0 +1,35 @@
+footer {
+  background-color: #000; /* solid black */
+  border-top: 1px solid #222;
+  padding: 1.5rem 2rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Left side - logo */
+.footer-logo img {
+  max-height: 50px;  /* restrict size */
+  width: auto;
+  display: block;
+  transition: opacity 0.3s ease;
+}
+
+.footer-logo img:hover {
+  opacity: 0.8;
+}
+
+/* Right side - text */
+.footer-text {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: left; /* make it left-aligned */
+  max-width: 600px;
+}
